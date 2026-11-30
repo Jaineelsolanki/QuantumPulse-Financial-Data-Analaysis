@@ -45,6 +45,14 @@ Convert the prepared QuantumPulse state screens and interaction assets into a cl
 | Interaction prototype | Define a reproducible walkthrough and acceptance checklist | Documentation completed; .pie assembly pending |
 | Validation & handoff | Establish measurable checks and evidence capture | Checklist created; validation pending |
 
+## Requirement alignment review
+This specification is checked against the repository's stated project principles:
+- Keep essential data visible without requiring hover or expansion.
+- Preserve numeric precision, units, signs, timestamps, and missing-value semantics when state screens are assembled.
+- Use text, iconography, and position alongside color to communicate severity.
+- Avoid labeling mock values or heuristic visual-path illustrations as live data or measured eye-tracking findings.
+- Record decisions, limitations, and evidence so the handoff is reproducible.
+
 ## Not completed / limitations
 - Native ProtoPie Studio assembly and saved `.pie` file are not verified.
 - Playback of the interactions described above has not been verified.
